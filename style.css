@@ -6,7 +6,7 @@
 
 body {
   font-family: system-ui, -apple-system, sans-serif;
-  background-image: url(/pic-1.jpg);
+  background-image: url("./pic-1.jpg");
   color: #0f172a;
   min-height: 100vh;
   padding: 24px 14px;
